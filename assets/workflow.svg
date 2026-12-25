@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="860" viewBox="0 0 960 860" role="img" aria-labelledby="title desc">
+<title id="title">From headline to findings</title><desc id="desc">The conditional graph avoids delegation when there are no grounded candidates.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8" fill="#94a3b8"/></marker></defs>
+<rect width="960" height="860" rx="20" fill="#101827"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<text x="480" y="47" font-size="28" fill="#ffffff" font-weight="bold">From headline to findings</text>
+<rect x="220" y="80" width="520" height="76" rx="12" fill="#5865F2"/><text x="480.0" y="114.0" font-size="21" fill="#ffffff" font-weight="bold">Submit headline</text><text x="480.0" y="141.0" font-size="15" fill="#e2e8f0">Choose illustrative demo or live investigation</text>
+<path d="M480 156 V185" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="220" y="194" width="520" height="84" rx="12" fill="#1e40af"/><text x="480.0" y="232.0" font-size="21" fill="#ffffff" font-weight="bold">Extract entities</text><text x="480.0" y="259.0" font-size="15" fill="#e2e8f0">Direct participants and indirect hypotheses</text>
+<path d="M480 278 V305" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M480 312 L674 377 L480 442 L286 377 Z" fill="#92400e"/>
+<text x="480" y="372" font-size="21" fill="#ffffff" font-weight="bold">Grounded</text>
+<text x="480" y="399" font-size="21" fill="#ffffff" font-weight="bold">candidates?</text>
+<path d="M480 442 V472" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="505" y="462" font-size="14" fill="#cbd5e1">Yes</text>
+<rect x="220" y="480" width="520" height="76" rx="12" fill="#5865F2"/><text x="480.0" y="514.0" font-size="21" fill="#ffffff" font-weight="bold">Delegate to resolver</text><text x="480.0" y="541.0" font-size="15" fill="#e2e8f0">A2A discovery and streaming task</text>
+<path d="M480 556 V578" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="220" y="586" width="520" height="76" rx="12" fill="#334155"/><text x="480.0" y="620.0" font-size="21" fill="#ffffff" font-weight="bold">Resolve ticker identity</text><text x="480.0" y="647.0" font-size="15" fill="#e2e8f0">Matched / ambiguous / unresolved</text>
+<path d="M480 662 V687" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M674 377 H855 V730 H748" stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="800" y="365" font-size="14" fill="#cbd5e1">No · skip</text>
+<rect x="220" y="696" width="520" height="76" rx="12" fill="#166534"/><text x="480.0" y="730.0" font-size="21" fill="#ffffff" font-weight="bold">Assemble result artifact</text><text x="480.0" y="757.0" font-size="15" fill="#e2e8f0">Evidence, hypotheses, provenance, usage</text>
+<text x="480" y="816" font-size="17" fill="#cbd5e1">A ticker match validates identity, not the stated event.</text>
+<text x="480" y="842" font-size="15" fill="#cbd5e1">No trade recommendations, market forecasts or invented tickers.</text>
+</g></svg>
