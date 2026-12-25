@@ -96,6 +96,8 @@ pytest -q -rs
 
 Tests exercise exact matching, ambiguous share classes, unknown entities, literal evidence validation, API caching, model-call budgets, conditional routing and SDK-to-SDK streaming exchanges through ASGI transports. See [validation status](VALIDATION.md).
 
+GitHub Actions passed linting and all 26 tests, including both graphs and the A2A handoff. [View the validated run](https://github.com/bivasb/headline-detective/actions/runs/51708559766).
+
 ## Scope
 
 Research education, not a trading signal. Headline text is user supplied; factual claims and inferred relationships are not independently verified. No quotes, portfolio recommendations, trades or broker integrations. Local tasks use in-memory storage, and the endpoints are unauthenticated; do not expose them to the Internet. The Dockerfile is a starting point, not a deployed AgentCore runtime.
